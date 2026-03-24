@@ -1,0 +1,11 @@
+scenario,start_node,nearest_hospital,algorithm,path,distance_km,runtime_ms,memory_kb
+1,Fulda Bahnhof,Herz-Jesu-Krankenhaus Fulda,Dijkstra,Fulda Bahnhof -> Herz-Jesu-Krankenhaus Fulda,0.599,0.02050003968179226,1.7265625
+1,Fulda Bahnhof,Herz-Jesu-Krankenhaus Fulda,A*,Fulda Bahnhof -> Herz-Jesu-Krankenhaus Fulda,0.599,0.05889998283237219,2.0
+2,Fulda Cathedral,Dalberg Klinik Fulda,Dijkstra,Fulda Cathedral -> Dalberg Klinik Fulda,0.19,0.011299969628453255,1.1328125
+2,Fulda Cathedral,Dalberg Klinik Fulda,A*,Fulda Cathedral -> Dalberg Klinik Fulda,0.19,0.019999919459223747,1.6640625
+3,Kloster Frauenberg,Herz-Jesu-Krankenhaus Fulda,Dijkstra,Kloster Frauenberg -> Herz-Jesu-Krankenhaus Fulda,0.377,0.006399932317435741,1.1328125
+3,Kloster Frauenberg,Herz-Jesu-Krankenhaus Fulda,A*,Kloster Frauenberg -> Herz-Jesu-Krankenhaus Fulda,0.377,0.019000028260052204,1.6640625
+4,Fulda Aue,Dalberg Klinik Fulda,Dijkstra,Fulda Aue -> Schlossgarten -> Fulda City Palace -> Dalberg Klinik Fulda,0.881,0.023999949917197227,1.6640625
+4,Fulda Aue,Dalberg Klinik Fulda,A*,Fulda Aue -> Schlossgarten -> Fulda City Palace -> Dalberg Klinik Fulda,0.881,0.036800047382712364,1.6953125
+5,Orangerie,Dalberg Klinik Fulda,Dijkstra,Orangerie -> Schlossgarten -> Fulda City Palace -> Dalberg Klinik Fulda,0.364,0.018399907276034355,1.6640625
+5,Orangerie,Dalberg Klinik Fulda,A*,Orangerie -> Schlossgarten -> Fulda City Palace -> Dalberg Klinik Fulda,0.364,0.03390002530068159,1.6953125

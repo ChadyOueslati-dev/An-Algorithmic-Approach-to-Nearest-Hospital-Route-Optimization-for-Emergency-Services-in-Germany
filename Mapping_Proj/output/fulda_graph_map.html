@@ -1,0 +1,1509 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_1add222c1abb0863915934acfa1ffc0d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_1add222c1abb0863915934acfa1ffc0d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_1add222c1abb0863915934acfa1ffc0d = L.map(
+                "map_1add222c1abb0863915934acfa1ffc0d",
+                {
+                    center: [50.5558, 9.6808],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 14,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_7f2fc1cc2ac6b329aabe324b0a769b8e = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_7f2fc1cc2ac6b329aabe324b0a769b8e.addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var marker_b7ee5adbec6039aeb4b3216f08a722ce = L.marker(
+                [50.5536, 9.6768],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_c6aba801492420e6ef3f9e033afc2f71 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_94915cdbe8497e79da3b424c17612c32 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a3ae36229ade2e30c8994f07ae107a07 = $(`<div id="html_a3ae36229ade2e30c8994f07ae107a07" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>Fulda Cathedral</h4>             <p><b>Type:</b> poi</p>             <p><b>Address:</b> Domplatz Fulda</p>         </div>         </div>`)[0];
+                popup_94915cdbe8497e79da3b424c17612c32.setContent(html_a3ae36229ade2e30c8994f07ae107a07);
+            
+        
+
+        marker_b7ee5adbec6039aeb4b3216f08a722ce.bindPopup(popup_94915cdbe8497e79da3b424c17612c32)
+        ;
+
+        
+    
+    
+            marker_b7ee5adbec6039aeb4b3216f08a722ce.bindTooltip(
+                `<div>
+                     Fulda Cathedral
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b7ee5adbec6039aeb4b3216f08a722ce.setIcon(icon_c6aba801492420e6ef3f9e033afc2f71);
+            
+    
+            var marker_81aa750f382a3a940e75b774be33ca98 = L.marker(
+                [50.5539, 9.6775],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_97db3e72a2933daf60e227699585f2f7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_55d906b6c5d6dcfacef863fb3bb9daef = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_e9c74424bc3138a493f33c797b923f61 = $(`<div id="html_e9c74424bc3138a493f33c797b923f61" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>St. Michael's Church</h4>             <p><b>Type:</b> poi</p>             <p><b>Address:</b> Michaelskirche Fulda</p>         </div>         </div>`)[0];
+                popup_55d906b6c5d6dcfacef863fb3bb9daef.setContent(html_e9c74424bc3138a493f33c797b923f61);
+            
+        
+
+        marker_81aa750f382a3a940e75b774be33ca98.bindPopup(popup_55d906b6c5d6dcfacef863fb3bb9daef)
+        ;
+
+        
+    
+    
+            marker_81aa750f382a3a940e75b774be33ca98.bindTooltip(
+                `<div>
+                     St. Michael's Church
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_81aa750f382a3a940e75b774be33ca98.setIcon(icon_97db3e72a2933daf60e227699585f2f7);
+            
+    
+            var marker_bb15b0774522996e1ccf6aff03ea793e = L.marker(
+                [50.5518, 9.6767],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_84d82fa38947b8653158861e1b2d990f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a8e6ebd783ca0a589e2fea2720d1ee3d = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_e9be931fc0d5503126a53a8331fc86b3 = $(`<div id="html_e9be931fc0d5503126a53a8331fc86b3" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>Fulda City Palace</h4>             <p><b>Type:</b> poi</p>             <p><b>Address:</b> Stadtschloss Fulda</p>         </div>         </div>`)[0];
+                popup_a8e6ebd783ca0a589e2fea2720d1ee3d.setContent(html_e9be931fc0d5503126a53a8331fc86b3);
+            
+        
+
+        marker_bb15b0774522996e1ccf6aff03ea793e.bindPopup(popup_a8e6ebd783ca0a589e2fea2720d1ee3d)
+        ;
+
+        
+    
+    
+            marker_bb15b0774522996e1ccf6aff03ea793e.bindTooltip(
+                `<div>
+                     Fulda City Palace
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bb15b0774522996e1ccf6aff03ea793e.setIcon(icon_84d82fa38947b8653158861e1b2d990f);
+            
+    
+            var marker_91dbfd266c1561f81c28a60ffdb5d2ed = L.marker(
+                [50.5487, 9.6772],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_f59d69bb13ea8184403f0c76b2885464 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_859d869b32992eb09a5233e307cd4901 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_2f9a7021d029a21dce919c7203b62bfc = $(`<div id="html_2f9a7021d029a21dce919c7203b62bfc" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>Orangerie</h4>             <p><b>Type:</b> poi</p>             <p><b>Address:</b> Schlossgarten Fulda</p>         </div>         </div>`)[0];
+                popup_859d869b32992eb09a5233e307cd4901.setContent(html_2f9a7021d029a21dce919c7203b62bfc);
+            
+        
+
+        marker_91dbfd266c1561f81c28a60ffdb5d2ed.bindPopup(popup_859d869b32992eb09a5233e307cd4901)
+        ;
+
+        
+    
+    
+            marker_91dbfd266c1561f81c28a60ffdb5d2ed.bindTooltip(
+                `<div>
+                     Orangerie
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_91dbfd266c1561f81c28a60ffdb5d2ed.setIcon(icon_f59d69bb13ea8184403f0c76b2885464);
+            
+    
+            var marker_3af625ee17d36df38556ca15dbb89fed = L.marker(
+                [50.5622, 9.6907],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_1664c735b7a377eb0890bec9a7952927 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dba83f345daf476871d3e2bac9f7a42e = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_4bfa76c13eb9be367bf9e6604c7a695a = $(`<div id="html_4bfa76c13eb9be367bf9e6604c7a695a" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>Kloster Frauenberg</h4>             <p><b>Type:</b> poi</p>             <p><b>Address:</b> Frauenberg Fulda</p>         </div>         </div>`)[0];
+                popup_dba83f345daf476871d3e2bac9f7a42e.setContent(html_4bfa76c13eb9be367bf9e6604c7a695a);
+            
+        
+
+        marker_3af625ee17d36df38556ca15dbb89fed.bindPopup(popup_dba83f345daf476871d3e2bac9f7a42e)
+        ;
+
+        
+    
+    
+            marker_3af625ee17d36df38556ca15dbb89fed.bindTooltip(
+                `<div>
+                     Kloster Frauenberg
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3af625ee17d36df38556ca15dbb89fed.setIcon(icon_1664c735b7a377eb0890bec9a7952927);
+            
+    
+            var marker_a407449dffe3eee92257269efa8829f2 = L.marker(
+                [50.5548, 9.684],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_0543a6add50d336d33cadabde4785beb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0c9bfe31ed905dd087a7bbcd8506c389 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_cfd25a2a01c43396d77e56d10620bc70 = $(`<div id="html_cfd25a2a01c43396d77e56d10620bc70" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>Fulda Bahnhof</h4>             <p><b>Type:</b> Central Train Station</p>             <p><b>Address:</b> Bahnhof Fulda</p>         </div>         </div>`)[0];
+                popup_0c9bfe31ed905dd087a7bbcd8506c389.setContent(html_cfd25a2a01c43396d77e56d10620bc70);
+            
+        
+
+        marker_a407449dffe3eee92257269efa8829f2.bindPopup(popup_0c9bfe31ed905dd087a7bbcd8506c389)
+        ;
+
+        
+    
+    
+            marker_a407449dffe3eee92257269efa8829f2.bindTooltip(
+                `<div>
+                     Fulda Bahnhof
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a407449dffe3eee92257269efa8829f2.setIcon(icon_0543a6add50d336d33cadabde4785beb);
+            
+    
+            var marker_8c3ef0c24f42262e6630f2cc91a08691 = L.marker(
+                [50.5465, 9.6845],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_37a8068c3df0b2fd3090257a7e382ee9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f36389036703161686f8b98bb2579655 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_b134069c7d6875e0c1e4c098d1c2cc5d = $(`<div id="html_b134069c7d6875e0c1e4c098d1c2cc5d" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>Fulda Aue</h4>             <p><b>Type:</b> poi</p>             <p><b>Address:</b> Fulda Aue Fulda</p>         </div>         </div>`)[0];
+                popup_f36389036703161686f8b98bb2579655.setContent(html_b134069c7d6875e0c1e4c098d1c2cc5d);
+            
+        
+
+        marker_8c3ef0c24f42262e6630f2cc91a08691.bindPopup(popup_f36389036703161686f8b98bb2579655)
+        ;
+
+        
+    
+    
+            marker_8c3ef0c24f42262e6630f2cc91a08691.bindTooltip(
+                `<div>
+                     Fulda Aue
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8c3ef0c24f42262e6630f2cc91a08691.setIcon(icon_37a8068c3df0b2fd3090257a7e382ee9);
+            
+    
+            var marker_283b8deffef514b3a9dcad63a9d07485 = L.marker(
+                [50.5509, 9.6749],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_60cd867cff2ddcc4209425f93e8e6419 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b10b6e0104e8fd3bd4c55fc2f3c2397f = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_c441fa9ce0eaa95ca0d4884fcab11197 = $(`<div id="html_c441fa9ce0eaa95ca0d4884fcab11197" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>Paulustor</h4>             <p><b>Type:</b> poi</p>             <p><b>Address:</b> Paulustor Fulda</p>         </div>         </div>`)[0];
+                popup_b10b6e0104e8fd3bd4c55fc2f3c2397f.setContent(html_c441fa9ce0eaa95ca0d4884fcab11197);
+            
+        
+
+        marker_283b8deffef514b3a9dcad63a9d07485.bindPopup(popup_b10b6e0104e8fd3bd4c55fc2f3c2397f)
+        ;
+
+        
+    
+    
+            marker_283b8deffef514b3a9dcad63a9d07485.bindTooltip(
+                `<div>
+                     Paulustor
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_283b8deffef514b3a9dcad63a9d07485.setIcon(icon_60cd867cff2ddcc4209425f93e8e6419);
+            
+    
+            var marker_838a424fcbb2181f98a6665882834157 = L.marker(
+                [50.5527, 9.6759],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_db1b5273b77266778f9e8f02e5f12e68 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_46fa2dcfc16c112c0ef26c5e1fdb1cee = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_2b7b17fd82aa30c79c39c365b736662e = $(`<div id="html_2b7b17fd82aa30c79c39c365b736662e" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>Vonderau Museum</h4>             <p><b>Type:</b> poi</p>             <p><b>Address:</b> Jesuitenplatz 2 Fulda</p>         </div>         </div>`)[0];
+                popup_46fa2dcfc16c112c0ef26c5e1fdb1cee.setContent(html_2b7b17fd82aa30c79c39c365b736662e);
+            
+        
+
+        marker_838a424fcbb2181f98a6665882834157.bindPopup(popup_46fa2dcfc16c112c0ef26c5e1fdb1cee)
+        ;
+
+        
+    
+    
+            marker_838a424fcbb2181f98a6665882834157.bindTooltip(
+                `<div>
+                     Vonderau Museum
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_838a424fcbb2181f98a6665882834157.setIcon(icon_db1b5273b77266778f9e8f02e5f12e68);
+            
+    
+            var marker_5cb07bcc841dc0a783ab62d8dba3fd1a = L.marker(
+                [50.5499, 9.677],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_65b3e064b1e9178fe112ec661bb95ea1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c7de2b52eccb9436e95ea08f5b4ddd86 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_8d78ea1be923236957a184dae4609a3a = $(`<div id="html_8d78ea1be923236957a184dae4609a3a" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>Schlossgarten</h4>             <p><b>Type:</b> poi</p>             <p><b>Address:</b> Schlossgarten Fulda</p>         </div>         </div>`)[0];
+                popup_c7de2b52eccb9436e95ea08f5b4ddd86.setContent(html_8d78ea1be923236957a184dae4609a3a);
+            
+        
+
+        marker_5cb07bcc841dc0a783ab62d8dba3fd1a.bindPopup(popup_c7de2b52eccb9436e95ea08f5b4ddd86)
+        ;
+
+        
+    
+    
+            marker_5cb07bcc841dc0a783ab62d8dba3fd1a.bindTooltip(
+                `<div>
+                     Schlossgarten
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5cb07bcc841dc0a783ab62d8dba3fd1a.setIcon(icon_65b3e064b1e9178fe112ec661bb95ea1);
+            
+    
+            var marker_dd56b066801ae9f6939d4d9581a610d5 = L.marker(
+                [50.5515, 9.6789],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_9aca721800a908cc7efd446a9b4e2cc5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0f9815ecc0408fd81f5f7ae2b2ffd383 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_979fee432bd9088275ba290354f323d8 = $(`<div id="html_979fee432bd9088275ba290354f323d8" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>Universitätsplatz</h4>             <p><b>Type:</b> poi</p>             <p><b>Address:</b> Universitätsplatz Fulda</p>         </div>         </div>`)[0];
+                popup_0f9815ecc0408fd81f5f7ae2b2ffd383.setContent(html_979fee432bd9088275ba290354f323d8);
+            
+        
+
+        marker_dd56b066801ae9f6939d4d9581a610d5.bindPopup(popup_0f9815ecc0408fd81f5f7ae2b2ffd383)
+        ;
+
+        
+    
+    
+            marker_dd56b066801ae9f6939d4d9581a610d5.bindTooltip(
+                `<div>
+                     Universitätsplatz
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dd56b066801ae9f6939d4d9581a610d5.setIcon(icon_9aca721800a908cc7efd446a9b4e2cc5);
+            
+    
+            var marker_91ea36713246d6d2efa1b585149249af = L.marker(
+                [50.551, 9.6837],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_ec3cc01475c1b6806fea515ced7c5805 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ed921647f416f2bde549249769be6d5d = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_23ca0f507cd5c8a3d7ea82f27f23e454 = $(`<div id="html_23ca0f507cd5c8a3d7ea82f27f23e454" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>Esperantoplatz</h4>             <p><b>Type:</b> poi</p>             <p><b>Address:</b> Esperantoplatz Fulda</p>         </div>         </div>`)[0];
+                popup_ed921647f416f2bde549249769be6d5d.setContent(html_23ca0f507cd5c8a3d7ea82f27f23e454);
+            
+        
+
+        marker_91ea36713246d6d2efa1b585149249af.bindPopup(popup_ed921647f416f2bde549249769be6d5d)
+        ;
+
+        
+    
+    
+            marker_91ea36713246d6d2efa1b585149249af.bindTooltip(
+                `<div>
+                     Esperantoplatz
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_91ea36713246d6d2efa1b585149249af.setIcon(icon_ec3cc01475c1b6806fea515ced7c5805);
+            
+    
+            var marker_9ac261d8fe89365e14b00464c5ca7320 = L.marker(
+                [50.5479, 9.7006],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_d9b22784a4632128ae9069b916f7cb6c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7bde9b12d764657b7fac5c999b1160a6 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_92d2db750aef0c79a8d3ba93b4eca94f = $(`<div id="html_92d2db750aef0c79a8d3ba93b4eca94f" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>Klinikum Fulda</h4>             <p><b>Type:</b> hospital</p>             <p><b>Address:</b> Pacelliallee 4 36043 Fulda</p>         </div>         </div>`)[0];
+                popup_7bde9b12d764657b7fac5c999b1160a6.setContent(html_92d2db750aef0c79a8d3ba93b4eca94f);
+            
+        
+
+        marker_9ac261d8fe89365e14b00464c5ca7320.bindPopup(popup_7bde9b12d764657b7fac5c999b1160a6)
+        ;
+
+        
+    
+    
+            marker_9ac261d8fe89365e14b00464c5ca7320.bindTooltip(
+                `<div>
+                     Klinikum Fulda
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9ac261d8fe89365e14b00464c5ca7320.setIcon(icon_d9b22784a4632128ae9069b916f7cb6c);
+            
+    
+            var marker_bcac473d7d6934bcefa9e30baa4a54ee = L.marker(
+                [50.5589, 9.6895],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_26a94ea3fa9ab07c84ad2b2dbbe3af39 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_394ed12066f3e0266b6512b6f908be84 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_55a373ebdca8e1c2c1576caa24a9ad2f = $(`<div id="html_55a373ebdca8e1c2c1576caa24a9ad2f" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>Herz-Jesu-Krankenhaus Fulda</h4>             <p><b>Type:</b> hospital</p>             <p><b>Address:</b> Buttlarstraße 74 36039 Fulda</p>         </div>         </div>`)[0];
+                popup_394ed12066f3e0266b6512b6f908be84.setContent(html_55a373ebdca8e1c2c1576caa24a9ad2f);
+            
+        
+
+        marker_bcac473d7d6934bcefa9e30baa4a54ee.bindPopup(popup_394ed12066f3e0266b6512b6f908be84)
+        ;
+
+        
+    
+    
+            marker_bcac473d7d6934bcefa9e30baa4a54ee.bindTooltip(
+                `<div>
+                     Herz-Jesu-Krankenhaus Fulda
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bcac473d7d6934bcefa9e30baa4a54ee.setIcon(icon_26a94ea3fa9ab07c84ad2b2dbbe3af39);
+            
+    
+            var marker_3c171012f23caebfabe771aba1ebfef9 = L.marker(
+                [50.5519, 9.6765],
+                {
+}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            var icon_4736b81f81a96c74f4caef2c786c930b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plus-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_267e669f6c8801174d3de2f6bc38dd47 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_f2cc1a2228599be358ef29af2ff6f22d = $(`<div id="html_f2cc1a2228599be358ef29af2ff6f22d" style="width: 100.0%; height: 100.0%;">         <div style="width:250px; font-family: Arial;">             <h4>Dalberg Klinik Fulda</h4>             <p><b>Type:</b> hospital</p>             <p><b>Address:</b> Dalbergstraße 5 36037 Fulda</p>         </div>         </div>`)[0];
+                popup_267e669f6c8801174d3de2f6bc38dd47.setContent(html_f2cc1a2228599be358ef29af2ff6f22d);
+            
+        
+
+        marker_3c171012f23caebfabe771aba1ebfef9.bindPopup(popup_267e669f6c8801174d3de2f6bc38dd47)
+        ;
+
+        
+    
+    
+            marker_3c171012f23caebfabe771aba1ebfef9.bindTooltip(
+                `<div>
+                     Dalberg Klinik Fulda
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3c171012f23caebfabe771aba1ebfef9.setIcon(icon_4736b81f81a96c74f4caef2c786c930b);
+            
+    
+            var poly_line_59b4aa49f5f2e8187e4ef2161c0d2c08 = L.polyline(
+                [[50.5536, 9.6768], [50.5539, 9.6775]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_59b4aa49f5f2e8187e4ef2161c0d2c08.bindTooltip(
+                `<div>
+                     Fulda Cathedral ↔ St. Michael's Church (0.06 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_390f0ec3575f29820cf8f73da70b11d0 = L.polyline(
+                [[50.5536, 9.6768], [50.5527, 9.6759]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_390f0ec3575f29820cf8f73da70b11d0.bindTooltip(
+                `<div>
+                     Fulda Cathedral ↔ Vonderau Museum (0.119 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_07fc1aad88f7a634fd4ee0c0bb2fcaa2 = L.polyline(
+                [[50.5536, 9.6768], [50.5519, 9.6765]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_07fc1aad88f7a634fd4ee0c0bb2fcaa2.bindTooltip(
+                `<div>
+                     Fulda Cathedral ↔ Dalberg Klinik Fulda (0.19 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_45190d4c9db24d0bf28f9846e7d8db0f = L.polyline(
+                [[50.5539, 9.6775], [50.5527, 9.6759]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_45190d4c9db24d0bf28f9846e7d8db0f.bindTooltip(
+                `<div>
+                     St. Michael's Church ↔ Vonderau Museum (0.175 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_20b9f1f81a677cabd0b2bf19b585f9ca = L.polyline(
+                [[50.5539, 9.6775], [50.5519, 9.6765]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_20b9f1f81a677cabd0b2bf19b585f9ca.bindTooltip(
+                `<div>
+                     St. Michael's Church ↔ Dalberg Klinik Fulda (0.233 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_e5eb4857011518d68ba5f0e1fc5f9e97 = L.polyline(
+                [[50.5539, 9.6775], [50.5622, 9.6907]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_e5eb4857011518d68ba5f0e1fc5f9e97.bindTooltip(
+                `<div>
+                     St. Michael's Church ↔ Kloster Frauenberg (1.312 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_dc11ada0b413ff357835e4d4bb984757 = L.polyline(
+                [[50.5539, 9.6775], [50.5548, 9.684]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_dc11ada0b413ff357835e4d4bb984757.bindTooltip(
+                `<div>
+                     St. Michael's Church ↔ Fulda Bahnhof (0.47 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_496ea8747be8d09f722a1a20ed102617 = L.polyline(
+                [[50.5518, 9.6767], [50.5519, 9.6765]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_496ea8747be8d09f722a1a20ed102617.bindTooltip(
+                `<div>
+                     Fulda City Palace ↔ Dalberg Klinik Fulda (0.018 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_2aa21586a18187c552dbc5a7c903a8fe = L.polyline(
+                [[50.5518, 9.6767], [50.5527, 9.6759]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_2aa21586a18187c552dbc5a7c903a8fe.bindTooltip(
+                `<div>
+                     Fulda City Palace ↔ Vonderau Museum (0.115 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_fdf0a2a318d2bb9331273e610340cec9 = L.polyline(
+                [[50.5518, 9.6767], [50.5515, 9.6789]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_fdf0a2a318d2bb9331273e610340cec9.bindTooltip(
+                `<div>
+                     Fulda City Palace ↔ Universitätsplatz (0.159 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_930f7026c466420c9496719ac974f98e = L.polyline(
+                [[50.5518, 9.6767], [50.5509, 9.6749]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_930f7026c466420c9496719ac974f98e.bindTooltip(
+                `<div>
+                     Fulda City Palace ↔ Paulustor (0.162 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_ba5cdedbd0b9ef2935d5016cf3aca4af = L.polyline(
+                [[50.5518, 9.6767], [50.5499, 9.677]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_ba5cdedbd0b9ef2935d5016cf3aca4af.bindTooltip(
+                `<div>
+                     Fulda City Palace ↔ Schlossgarten (0.212 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_54f339338436a0c5685c778b09db4edc = L.polyline(
+                [[50.5487, 9.6772], [50.5499, 9.677]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_54f339338436a0c5685c778b09db4edc.bindTooltip(
+                `<div>
+                     Orangerie ↔ Schlossgarten (0.134 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_88ca66a2ab2e36817b14da3d19bdcaaf = L.polyline(
+                [[50.5487, 9.6772], [50.5509, 9.6749]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_88ca66a2ab2e36817b14da3d19bdcaaf.bindTooltip(
+                `<div>
+                     Orangerie ↔ Paulustor (0.294 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_2d2ed7e0e2baac422d69a9d60cf2db8b = L.polyline(
+                [[50.5487, 9.6772], [50.5515, 9.6789]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_2d2ed7e0e2baac422d69a9d60cf2db8b.bindTooltip(
+                `<div>
+                     Orangerie ↔ Universitätsplatz (0.334 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_c167137930058ab95efe8bcacd797a43 = L.polyline(
+                [[50.5487, 9.6772], [50.5465, 9.6845]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_c167137930058ab95efe8bcacd797a43.bindTooltip(
+                `<div>
+                     Orangerie ↔ Fulda Aue (0.571 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_c61f2d279ac5d0d5fa9d1da6e3cb2657 = L.polyline(
+                [[50.5622, 9.6907], [50.5589, 9.6895]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_c61f2d279ac5d0d5fa9d1da6e3cb2657.bindTooltip(
+                `<div>
+                     Kloster Frauenberg ↔ Herz-Jesu-Krankenhaus Fulda (0.377 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_91bf703d69ac29dcafc0773b81a840aa = L.polyline(
+                [[50.5622, 9.6907], [50.5548, 9.684]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_91bf703d69ac29dcafc0773b81a840aa.bindTooltip(
+                `<div>
+                     Kloster Frauenberg ↔ Fulda Bahnhof (0.949 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_6026f0b85521241c4048f08a9f3a431a = L.polyline(
+                [[50.5548, 9.684], [50.551, 9.6837]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_6026f0b85521241c4048f08a9f3a431a.bindTooltip(
+                `<div>
+                     Fulda Bahnhof ↔ Esperantoplatz (0.423 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_f4198c245906972e7065bc42062cf564 = L.polyline(
+                [[50.5548, 9.684], [50.5515, 9.6789]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_f4198c245906972e7065bc42062cf564.bindTooltip(
+                `<div>
+                     Fulda Bahnhof ↔ Universitätsplatz (0.514 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_37401d97dac567413f63a5dd8be848eb = L.polyline(
+                [[50.5548, 9.684], [50.5479, 9.7006]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_37401d97dac567413f63a5dd8be848eb.bindTooltip(
+                `<div>
+                     Fulda Bahnhof ↔ Klinikum Fulda (1.401 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_ca42959d9541c8de6da2da77ed08b3c1 = L.polyline(
+                [[50.5548, 9.684], [50.5589, 9.6895]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_ca42959d9541c8de6da2da77ed08b3c1.bindTooltip(
+                `<div>
+                     Fulda Bahnhof ↔ Herz-Jesu-Krankenhaus Fulda (0.599 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_d213b7b2467186cfd1a120dc2a0168f6 = L.polyline(
+                [[50.5465, 9.6845], [50.551, 9.6837]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_d213b7b2467186cfd1a120dc2a0168f6.bindTooltip(
+                `<div>
+                     Fulda Aue ↔ Esperantoplatz (0.504 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_4f80d951b1d37f095d2293c214b11582 = L.polyline(
+                [[50.5465, 9.6845], [50.5499, 9.677]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_4f80d951b1d37f095d2293c214b11582.bindTooltip(
+                `<div>
+                     Fulda Aue ↔ Schlossgarten (0.651 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_bdb50c9d0afb08958fa71a277efad2ca = L.polyline(
+                [[50.5465, 9.6845], [50.5479, 9.7006]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_bdb50c9d0afb08958fa71a277efad2ca.bindTooltip(
+                `<div>
+                     Fulda Aue ↔ Klinikum Fulda (1.148 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_33d488f0d9fef8762b70580fc0e3fea9 = L.polyline(
+                [[50.5509, 9.6749], [50.5519, 9.6765]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_33d488f0d9fef8762b70580fc0e3fea9.bindTooltip(
+                `<div>
+                     Paulustor ↔ Dalberg Klinik Fulda (0.159 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_cea3c713981362adb35ca56fec52c047 = L.polyline(
+                [[50.5509, 9.6749], [50.5499, 9.677]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_cea3c713981362adb35ca56fec52c047.bindTooltip(
+                `<div>
+                     Paulustor ↔ Schlossgarten (0.185 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_a21abccf5591358e588610a956d3c2a0 = L.polyline(
+                [[50.5527, 9.6759], [50.5519, 9.6765]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_a21abccf5591358e588610a956d3c2a0.bindTooltip(
+                `<div>
+                     Vonderau Museum ↔ Dalberg Klinik Fulda (0.099 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_56ed3f80eec609f32579032b3b1f011f = L.polyline(
+                [[50.5499, 9.677], [50.5515, 9.6789]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_56ed3f80eec609f32579032b3b1f011f.bindTooltip(
+                `<div>
+                     Schlossgarten ↔ Universitätsplatz (0.223 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_f81e2b1d4e0b0d280f6abee3982019ea = L.polyline(
+                [[50.5499, 9.677], [50.551, 9.6837]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_f81e2b1d4e0b0d280f6abee3982019ea.bindTooltip(
+                `<div>
+                     Schlossgarten ↔ Esperantoplatz (0.489 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_48f9ba2a7e3a689faa78554800d8f644 = L.polyline(
+                [[50.5515, 9.6789], [50.5519, 9.6765]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_48f9ba2a7e3a689faa78554800d8f644.bindTooltip(
+                `<div>
+                     Universitätsplatz ↔ Dalberg Klinik Fulda (0.175 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_38dbaf1033c53c3e8ac177f9921b5b20 = L.polyline(
+                [[50.5515, 9.6789], [50.551, 9.6837]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_38dbaf1033c53c3e8ac177f9921b5b20.bindTooltip(
+                `<div>
+                     Universitätsplatz ↔ Esperantoplatz (0.344 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_a114e1db5b51684fb4de923025085073 = L.polyline(
+                [[50.551, 9.6837], [50.5479, 9.7006]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_a114e1db5b51684fb4de923025085073.bindTooltip(
+                `<div>
+                     Esperantoplatz ↔ Klinikum Fulda (1.243 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_a9397394d190f71cb49d2baef820c078 = L.polyline(
+                [[50.551, 9.6837], [50.5589, 9.6895]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.6, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_a9397394d190f71cb49d2baef820c078.bindTooltip(
+                `<div>
+                     Esperantoplatz ↔ Herz-Jesu-Krankenhaus Fulda (0.969 km)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_5e1bb9caee77020987f98474325efa8a = L.polyline(
+                [[50.5548, 9.684], [50.5589, 9.6895]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_5e1bb9caee77020987f98474325efa8a.bindTooltip(
+                `<div>
+                     Scenario 1: Fulda Bahnhof → Herz-Jesu-Krankenhaus Fulda
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_ca55740a44a969ee7265a10c16ca89b3 = L.polyline(
+                [[50.5536, 9.6768], [50.5519, 9.6765]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_ca55740a44a969ee7265a10c16ca89b3.bindTooltip(
+                `<div>
+                     Scenario 2: Fulda Cathedral → Dalberg Klinik Fulda
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_d24a1963ff88e3ceb96c747dfef9acb9 = L.polyline(
+                [[50.5622, 9.6907], [50.5589, 9.6895]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_d24a1963ff88e3ceb96c747dfef9acb9.bindTooltip(
+                `<div>
+                     Scenario 3: Kloster Frauenberg → Herz-Jesu-Krankenhaus Fulda
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_d305e6596ea6d398b5fbde8a0e6f3053 = L.polyline(
+                [[50.5465, 9.6845], [50.5499, 9.677]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_d305e6596ea6d398b5fbde8a0e6f3053.bindTooltip(
+                `<div>
+                     Scenario 4: Fulda Aue → Dalberg Klinik Fulda
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_0c34b14eccc876bd06e390479bc37391 = L.polyline(
+                [[50.5499, 9.677], [50.5518, 9.6767]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_0c34b14eccc876bd06e390479bc37391.bindTooltip(
+                `<div>
+                     Scenario 4: Fulda Aue → Dalberg Klinik Fulda
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_acd074d8c3322091ac2c0778039a5943 = L.polyline(
+                [[50.5518, 9.6767], [50.5519, 9.6765]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_acd074d8c3322091ac2c0778039a5943.bindTooltip(
+                `<div>
+                     Scenario 4: Fulda Aue → Dalberg Klinik Fulda
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_bf6693c9705bd1f09082ea2ff7ae8916 = L.polyline(
+                [[50.5487, 9.6772], [50.5499, 9.677]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_bf6693c9705bd1f09082ea2ff7ae8916.bindTooltip(
+                `<div>
+                     Scenario 5: Orangerie → Dalberg Klinik Fulda
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_67e91fb66b6ca25b9f1e58af2d226260 = L.polyline(
+                [[50.5499, 9.677], [50.5518, 9.6767]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_67e91fb66b6ca25b9f1e58af2d226260.bindTooltip(
+                `<div>
+                     Scenario 5: Orangerie → Dalberg Klinik Fulda
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_81d2533c8f91ee86b3e586c14c98f36a = L.polyline(
+                [[50.5518, 9.6767], [50.5519, 9.6765]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_1add222c1abb0863915934acfa1ffc0d);
+        
+    
+            poly_line_81d2533c8f91ee86b3e586c14c98f36a.bindTooltip(
+                `<div>
+                     Scenario 5: Orangerie → Dalberg Klinik Fulda
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
